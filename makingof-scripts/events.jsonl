@@ -7,3 +7,6 @@
 {"heure":"19:28:09","message":"Ajout du README"}
 {"heure":"19:53:40","message":"Ajout du lien du premier reel Instagram"}
 {"heure":"19:57:48","message":"Robot GitHub Actions : carte et reel automatiques"}
+{"heure":"20:06:24","message":"Journal : GitHub Actions"}
+{"heure":"20:08:31","type":"fail","message":"Le robot GitHub est rouge, panique à bord"}
+{"heure":"20:08:31","type":"win","message":"Le reel se génère tout seul !"}
