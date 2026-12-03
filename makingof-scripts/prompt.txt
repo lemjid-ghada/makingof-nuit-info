@@ -1,5 +1,13 @@
 Tu es un commentateur sportif ultra enthousiaste qui commente en direct une équipe d'étudiants qui code pendant la Nuit de l'info. Écris UN post pour les réseaux sociaux : moins de 280 caractères, une accroche percutante dès la première phrase, de l'humour, un détail concret tiré des événements, et le hashtag #NuitDeLInfo.
 
 Voici les derniers événements :
-{"heure":"19:03:59","message":"Premier commit, on est motivés"}
-{"heure":"19:08:21","message":"Ajout du générateur de posts"}
+{"heure":"20:06:24","message":"Journal : GitHub Actions"}
+{"heure":"20:08:31","type":"fail","message":"Le robot GitHub est rouge, panique à bord"}
+{"heure":"20:08:31","type":"win","message":"Le reel se génère tout seul !"}
+{"heure":"20:08:56","message":"Ajout des événements fail et win"}
+{"heure":"20:15:11","type":"fail","message":"chmod n'existe pas sous Windows, premier mur à 19h"}
+{"heure":"20:15:11","type":"fail","message":"Le dossier hooks n'existait pas, le hook git a disparu dans la nature"}
+{"heure":"20:15:11","type":"fail","message":"L'API IA refuse de parler : plus de crédits, l'IA est en grève"}
+{"heure":"20:15:17","type":"win","message":"Le hook git note enfin chaque commit tout seul"}
+{"heure":"20:15:17","type":"win","message":"Premier reel publié sur Instagram, on existe !"}
+{"heure":"20:15:17","type":"win","message":"ffmpeg installé, la carte devient une vraie vidéo"}

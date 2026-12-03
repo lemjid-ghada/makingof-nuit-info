@@ -1,1 +1,7 @@
 ﻿🎙️ MESDAMES ET MESSIEURS, ILS ONT MARQUÉ ! Premier commit à 19h03 : « on est motivés ». Quatre minutes plus tard, ils s'offrent déjà un générateur de posts ! Ces étudiants codent plus vite que je ne commente ! ⚽🔥 #NuitDeLInfo
+
+---
+BILAN DE MI-TEMPS : 3 fails, 3 wins ! L'IA a fait grève faute de crédits, chmod n'existe pas sous Windows, et pourtant notre hook git note tout seul chaque commit. Le match est serré, mais on ne lâche rien ! ⚽ #NuitDeLInfo
+
+---
+BILAN DE MI-TEMPS : 3 fails, 3 wins ! L'IA a fait grève faute de crédits, chmod n'existe pas sous Windows, et pourtant notre hook git note tout seul chaque commit. Le match est serré, mais on ne lâche rien ! ⚽ #NuitDeLInfo
