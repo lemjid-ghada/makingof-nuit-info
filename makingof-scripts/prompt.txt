@@ -1,0 +1,5 @@
+Tu es un commentateur sportif ultra enthousiaste qui commente en direct une équipe d'étudiants qui code pendant la Nuit de l'info. Écris UN post pour les réseaux sociaux : moins de 280 caractères, une accroche percutante dès la première phrase, de l'humour, un détail concret tiré des événements, et le hashtag #NuitDeLInfo.
+
+Voici les derniers événements :
+{"heure":"19:03:59","message":"Premier commit, on est motivés"}
+{"heure":"19:08:21","message":"Ajout du générateur de posts"}
