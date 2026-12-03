@@ -17,5 +17,5 @@ Chaque commit de l'équipe devient du contenu pour les réseaux sociaux, avec un
 - node makingof-scripts/pack.js (paquet)
 
 ## Liens
-- Réseau social : (à ajouter)
+- Réseau social : https://www.instagram.com/reel/Dgfz_26xz-m/
 - Journal des itérations : voir ITERATIONS.md
