@@ -1,0 +1,33 @@
+﻿name: Making-of automatique
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Installer ffmpeg et les polices
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-color-emoji
+
+      - name: Générer la carte image
+        run: node makingof-scripts/card.js
+
+      - name: Générer le reel
+        run: node makingof-scripts/reel.js
+
+      - name: Préparer le paquet de publication
+        run: node makingof-scripts/pack.js
+
+      - name: Publier le résultat
+        uses: actions/upload-artifact@v4
+        with:
+          name: making-of
+          path: makingof-scripts/a-publier

@@ -48,13 +48,17 @@ const html = `<!DOCTYPE html>
 
 fs.writeFileSync("makingof-scripts/card.html", html, "utf8");
 
-// 4. Photographier la page avec Edge
-const edge = "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe";
+// 4. Photographier la page avec un navigateur
+const estWindows = process.platform === "win32";
+const navigateur = estWindows
+  ? "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+  : "google-chrome";
+const options = estWindows ? "" : "--no-sandbox";
 const url = pathToFileURL(path.resolve("makingof-scripts/card.html")).href;
 const sortie = path.resolve("makingof-scripts/card.png");
 
 execSync(
-  `"${edge}" --headless --disable-gpu --screenshot="${sortie}" --window-size=1080,1080 "${url}"`,
+  `"${navigateur}" --headless --disable-gpu ${options} --screenshot="${sortie}" --window-size=1080,1080 "${url}"`,
   { stdio: "ignore" }
 );
 
