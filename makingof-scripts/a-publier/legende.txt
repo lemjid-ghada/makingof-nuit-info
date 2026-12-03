@@ -1,1 +1,1 @@
-BILAN DE MI-TEMPS : 3 fails, 3 wins ! L'IA a fait grève faute de crédits, chmod n'existe pas sous Windows, et pourtant notre hook git note tout seul chaque commit. Le match est serré, mais on ne lâche rien ! ⚽ #NuitDeLInfo
+ALERTE RAVITAILLEMENT SUR LE TERRAIN ! L'équipe fait le plein d'énergie avec un menu de champion : Pasta et Escalope ! De quoi tenir jusqu'au bout de la nuit et terrasser les bugs. Le moral est au top, on repart au front ! #NuitDeLInfo
